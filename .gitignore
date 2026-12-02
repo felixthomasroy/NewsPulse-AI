@@ -1,0 +1,44 @@
+# Virtual environments
+venv/
+venv311/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Datasets
+data/
+*.parquet
+
+# Trained models
+models/
+models_backup*/
+*.keras
+*.h5
+*.pkl
+*.joblib
+
+# Training results
+results/
+results_backup*/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
